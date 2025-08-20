@@ -16,8 +16,8 @@ Objetivo: facilitar o **controle financeiro** e permitir **análises visuais** d
 
 ---
 
-## 🚀 Como usar
-1. Baixe o arquivo `.xlsx` deste repositório.
+## 🚀 Como usar (Planilha Paga)
+1. Baixe o arquivo `.xlsx`.
 2. Abra no **Microsoft Excel** (2016+ recomendado).
 3. Atualize a tabela de dados (cole seus dados nas abas **Meses**).
 4. Use os **filtros/segmentações** para explorar os gráficos.
